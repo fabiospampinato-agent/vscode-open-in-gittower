@@ -37,7 +37,7 @@
 - Added multi-root support
 
 ### Version 1.1.1
-- Fixed resursing walk up
+- Fixed recursing walk up
 
 ### Version 1.1.0
 - Added support for walking up the tree
